@@ -1,0 +1,12 @@
+# 생성된 다이제스트 산출물(개인 읽을거리) — 도구만 공개, 결과물은 미추적
+digest/*.md
+
+# node
+node_modules/
+npm-debug.log*
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,33 @@
+{
+  "name": "ai-news-digest",
+  "version": "1.0.0",
+  "description": "Dependency-free Node RSS/Atom + Discourse AI news digest collector (on-demand). Collect (deterministic) is separated from summarize (judgment) — maker != checker.",
+  "type": "commonjs",
+  "bin": {
+    "ai-news-digest": "digest.js"
+  },
+  "scripts": {
+    "start": "node digest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "rss",
+    "atom",
+    "discourse",
+    "digest",
+    "ai-news",
+    "news-aggregator",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Kim Hyeongmin (DBhyeong)",
+  "license": "MIT",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DBhyeong/ai-news-digest.git"
+  },
+  "homepage": "https://github.com/DBhyeong/ai-news-digest#readme"
+}
